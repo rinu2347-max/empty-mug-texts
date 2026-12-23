@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Empty Mug Texts You at 3 PM - make.fun entry validator / fallback printer.
+"""What Your Empty Mug Texts You at 3 PM - make.fun entry validator / fallback printer.
 Stdlib only. Prints the one-line entry and validates: single line, <=160 chars.
 """
 import pathlib, sys
