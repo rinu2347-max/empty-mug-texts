@@ -22,7 +22,7 @@
 - `Day 1 of being empty. Morale low. You drank the last sip and said 'one more won't hurt'. It hurt me.`
 - `This is your mug. HR says I can't refill myself. Please stop sighing at me like I quit.`
 
-The submitted line won: clearest voice, strongest punchline, and a command ending that sticks.
+The submitted line won after drafting several voices (needy mug, HR-complaint mug, dramatic diary mug): clearest voice, strongest punchline, and a command ending ("Kettle. Now.") that sticks and is quotable.
 
 ## Run
 
