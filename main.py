@@ -8,8 +8,10 @@ def load():
     p = pathlib.Path(__file__).with_name("entry.txt")
     try:
         lines = [l.rstrip("\n") for l in p.read_text(encoding="utf-8").splitlines() if l.strip()]
+        if len(lines) > 1:
+            raise ValueError(f"entry.txt must hold exactly one line, got {len(lines)}")
         return lines[0] if lines else FALLBACK
-    except Exception:
+    except OSError:
         return FALLBACK
 def main():
     text = load()
