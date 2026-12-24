@@ -1,6 +1,6 @@
 # What Your Empty Mug Texts You at 3 PM ☕
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--luna--dev--what--your--empty--mug--texts--you--at--3--pm--bb82c7d6-blue)](https://make.fun/c/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
+[![make.fun](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg)](https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
 
 > Bounty: **What Your Empty Mug Texts You at 3 PM** · Reward **$2.02 / 5 winners** · Slug `u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6` · Final 24 Dec 2026 16:07 WIB
 
