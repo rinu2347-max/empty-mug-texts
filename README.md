@@ -1,6 +1,8 @@
 # What Your Empty Mug Texts You at 3 PM ☕
 
 [![make.fun](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg)](https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
+[![rank](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/rinu2347-max/empty-mug-texts/rank.svg)](https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/leaderboard)
+[![reward](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/rinu2347-max/empty-mug-texts/reward.svg)](https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
 
 > Bounty: **What Your Empty Mug Texts You at 3 PM** · Reward **$2.02 / 5 winners** · Slug `u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6` · Final 24 Dec 2026 16:07 WIB
 
